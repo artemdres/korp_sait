@@ -1,0 +1,9 @@
+<h1>Войти</h1>
+<form method="post" action="/proverka_login">
+    {%csrf_token%}
+    <input type="text" name="login" placeholder="ваш login">
+    <input type="text" name="password" placeholder="Ваш password">
+    <button type="submit"  > войти </button>
+    
+</form>
+<h3> <a href="/registr"> создать акакунт </a> </h3>

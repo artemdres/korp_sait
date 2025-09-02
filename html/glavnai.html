@@ -1,0 +1,9 @@
+<h1>Главная</h1>
+
+<form method="post" action="/exet">
+{%csrf_token%} 
+<button type="submit">выход</button>
+
+</form>
+
+<h2> привет {{user.username}}</h2>

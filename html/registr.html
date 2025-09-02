@@ -1,0 +1,12 @@
+<h2> Регистрация</h2>
+
+
+<form method="post" action="/proverka_reg" >
+{%csrf_token%} 
+<h3 style="color: red;"> {{est_pol}}</h3>
+<input type="text" name="login" value="{{name}}" placeholder="ведите login">
+<input type="text" name="pass1" placeholder="проль">
+<input type="text" name="pass2" placeholder="потвердите пороль">
+<button type="submit">регистрация</button>
+</form>
+<h3 style="color:red ;"> {{text}}</h3>
